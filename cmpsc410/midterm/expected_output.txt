@@ -1,0 +1,11 @@
+"CACTUS"        [0.2833, 1]
+"DOGGY" [0.105, 1]
+"GLOBE" [0.5533, 1]
+"GROOVY"        [0.2833, 1]
+"HEARTS"        [0.2167, 1]
+"INFLATABLE"    [0.8367, 2]
+"POLITICAL"     [0.5533, 1]
+"RUBBER"        [0.105, 1]
+"TAPE"  [0.2167, 1]
+"WRAPPING"      [0.2167, 1]
+

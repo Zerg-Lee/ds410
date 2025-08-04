@@ -1,0 +1,13 @@
+CustomerID	Country
+ 	Bahrain
+12346	United Kingdom
+12347	Iceland
+12348	Finland
+12349	Italy
+12350	Norway
+12352	Norwa
+12353	Bahrain
+12354	Spain
+12355	Bahrain
+12356	Portugal
+12357	Switzerland

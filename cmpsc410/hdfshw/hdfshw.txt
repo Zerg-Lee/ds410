@@ -1,0 +1,37 @@
+Name:Zeyu Li
+Collaborators:
+
+--- Commands for #4: ---
+hdfs dfs -mkdir myhdfshwdata
+
+--- Commands for #5: ---
+cd words
+hdfs dfs hdfs dfs -put part-00000 myhdfshwdata
+hdfs dfs hdfs dfs -put part-00001 myhdfshwdata
+hdfs dfs hdfs dfs -put part-00002 myhdfshwdata
+hdfs dfs hdfs dfs -put part-00003 myhdfshwdata
+
+--- Commands for #6: ---
+hdfs dfs -ls
+
+--- Commands for #7: ---
+cd ..
+ls
+
+--- Commands for #8: ---
+hdfs dfs -ls myhdfshwdata
+
+--- Commands for #9: ---
+hdfs dfs -mv myhdfshwdata words
+
+--- Commands for #10: ---
+hdfs dfs -rm myhdfshwdata
+
+--- Commands for #11: ---
+hdfs dfs -tail words/part-00002
+
+--- Commands for #12: ---
+dfs dfs -stat "type:%F perm:%a %u:%g size:%b mtime:%y atime:%x name:%n" words/part-
+00001
+
+

@@ -1,0 +1,3 @@
+delete	1
+right	1
+finish	2
